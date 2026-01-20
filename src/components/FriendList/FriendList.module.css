@@ -1,0 +1,13 @@
+.list {
+    width: 360px;
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+    display: grid;
+    gap: 12px;
+  }
+  
+  .item {
+    margin: 0;
+  }
+  

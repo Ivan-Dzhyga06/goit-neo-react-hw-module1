@@ -1,0 +1,30 @@
+.table {
+    width: 520px;
+    margin-top: 24px;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .table th,
+  .table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e2e2e2;
+    text-align: left;
+  }
+  
+  .table thead th {
+    background: #f7f7f7;
+    font-weight: 700;
+  }
+  
+  .table tbody tr:nth-child(even) {
+    background: #fafafa;
+  }
+  
+  .type {
+    text-transform: capitalize;
+  }
+  
